@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/REACT-TRABAJO-DE-CLASE/',
+  base: '/REACT-TRABAJO-DE-CLASE-HASTA-DONDE-LLEGAMOS/',
   plugins: [
     react(),
     tailwindcss()
